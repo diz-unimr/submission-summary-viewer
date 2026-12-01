@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.4](https://github.com/diz-unimr/submission-summary-viewer/compare/v0.1.3...v0.1.4) (2026-12-01)
+
+
+### Bug Fixes
+
+* **deps:** update crates ([#12](https://github.com/diz-unimr/submission-summary-viewer/issues/12)) ([0d44e86](https://github.com/diz-unimr/submission-summary-viewer/commit/0d44e86e336adf1d37510e575ee6bde97cdebb5c))
+
 ## [0.1.3](https://github.com/diz-unimr/submission-summary-viewer/compare/v0.1.2...v0.1.3) (2026-02-05)
 
 
